@@ -1,0 +1,13 @@
+mlruns/
+models/
+reports/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store
+/tmp/mlflow_demo.log
+/tmp/serve_demo.log
